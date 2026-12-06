@@ -1,0 +1,6 @@
+process_states
+*.o
+*.exe
+*.pdf
+*.docx
+
